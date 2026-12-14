@@ -1,5 +1,5 @@
 # Agent
-## Agent =[ [(LLM + RL + Environment) x Harness]^CL ](https://sangjitao.github.io/AGI-on-the-Horizon/environment.html)
+## [Agent = [(LLM + RL + Environment) x Harness]^CL ](https://sangjitao.github.io/AGI-on-the-Horizon/environment.html)
 - Towards long-horizon agents: A survey, 2026.
 - From question answering to task completion: A survey on agent system and harness design, 2026.
 - Externalization in LLM agents: A unified review of memory, skills, protocols and harness engineering, 2026.
